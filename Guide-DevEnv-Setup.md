@@ -138,5 +138,5 @@ In the terminal that opens, type ./core3 and enter.
 Congratulations, you should now have a working MtGServer.
 
 
-If you prefer using the console, a command line version for setting up MySQL can be found here.
+If you prefer using the console, a command line version for setting up MySQL can be found [here.](https://github.com/ModTheGalaxy/mtgserver/wiki/Guide-MySQL-Setup---Command-Line)
 
