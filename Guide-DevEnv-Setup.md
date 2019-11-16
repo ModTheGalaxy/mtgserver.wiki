@@ -7,7 +7,7 @@ Requirements.
 
 Open virtualBox and select "import appliance" from the file menu.
 
-[[images/0001_import.png]]
+[[images/devenv_setup/0001_import.png]]
 
 Navigate to where you save the MtGServer download and select the file. Click next and select "Include all network adapter MAC addresses". It's good to get into the habit of selecting this as it save having to keep changing the IP address in your client if you add a new VM. Click Import.
 
