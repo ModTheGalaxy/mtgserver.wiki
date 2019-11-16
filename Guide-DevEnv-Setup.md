@@ -11,10 +11,15 @@ Open virtualBox and select "import appliance" from the file menu.
 
 Navigate to where you save the MtGServer download and select the file. Click next and select "Include all network adapter MAC addresses". It's good to get into the habit of selecting this as it save having to keep changing the IP address in your client if you add a new VM. Click Import.
 
+[[images/devenv_setup/0003_save_vm.png]]
+
 When the import has finished, the VM will be shown in the left hand pane. Right click on the Vm and select settings. Adjust the settings for your computer. Memory allocation, cores etc. Just make sure the invalid settings icon is not displayed at the bottom of the box, if it is fix any problems and continue. When finished, click OK. You can double click the VM to start it.
 
+[[images/devenv_setup/0005_settings.png]]
 
 You should then see the VM desktop.
+
+[[images/devenv_setup/0006_vm_desktop.png]]
 
 We just need to do a couple of things before we can load the server code.
 
@@ -28,6 +33,7 @@ This will update the package lists for new and existing programs. Google it if y
 
 You will now see the upgrade process start. Accept where necessary let it finish. It sould only take a short while.
 
+[[images/devenv_setup/0009_apt_upgrade.png]]
 
 Ok, thats the housekeeping done, now we can move on to actually installing the server code and the dependancies.
 
@@ -37,24 +43,35 @@ I've taken Scurby and Lordkators scripts and edited them for the MtGServer. Full
 
 About halfway down the read me is a long chain of commands. Highlight and copy this and then paste it into your teminal window.
 
+[[images/devenv_setup/0010_devenv_command.png]]
 
 It may start automatically, thats fine if it does. It will download a few packages and clone the DevEnv repo into the VM. When finished type cd ~/DevEnv/bin and enter.
 
 Now type ./reqd and enter.
 
+[[images/devenv_setup/0011_devenv_bin.png]]
+
 Again answer Y and accept where necessary, the installation of the required dependancy packages will start and you can just let it do it's thing.
 
 When finished type ./setup and enter.
 
-It will now start to clone the NtGServer repo to the VM.
+[[images/devenv_setup/0012_devenv_setup.png]]
+
+It will now start to clone the MtGServer repo to the VM.
 
 When the clone has finished, it will ask you for a password for the SQL database, enter 123456
 
-You may be asked for the sudo pasword first (depending on how much time has elapsed since the start), which is also 123456, so you'll either enter it two or three times.
+[[images/devenv_setup/0013_devenv_sql.png]]
+
+You may be asked for the sudo password first (depending on how much time has elapsed since the start), which is also 123456, so you'll either enter it two or three times.
 
 When setup, you should now get the message to build the server.
 
+[[images/devenv_setup/0014_devenv_build.png]]
+
 Accept and you will see the build process start. It will appear to freeze as it clones the publicEngine repo, this if fine as there is no progress counter and should take a couple of minutes or so.
+
+[[images/devenv_setup/0015_devenv_engine.png]]
 
 The build process will continue after the engine clone and should take about 30-60 mins depending on the speed of you computer.
 
@@ -62,7 +79,13 @@ Now would be a good time to copy the tre files into the VM. I have set up a shar
 
 If you make a folder on your C drive and call it vmshare you can copy your tre files into here. To access it from the VM, open a new terminal and type "sudo mount -t vboxsf vmshare ~/share/" and enter.
 
-In the VM file explorer, you will see a new folder at the bottom of the list /share. Clich and you can drag your tre files to the /workspace/tre folder. If you do this before the server has finished building, it will automatically start the server one the build has finished.
+[[images/devenv_setup/0017_devenv_vmshare.png]]
+
+[[images/devenv_setup/0018_devenv_vmshare2.png]]
+
+In the VM file explorer, you will see a new folder at the bottom of the list /share. Click and you can drag your tre files to the /workspace/tre folder. If you do this before the server has finished building, it will automatically start the server one the build has finished.
+
+[[images/devenv_setup/0019_devenv_tre.png]]
 
 One the server has started, let it build all the navmeshes, then save and stop the server.either type shutdown in the console, ctrl-C. shutdown is the safer method of the two.
 
@@ -86,13 +109,27 @@ To set up MySQL Workbench, open a new terminal window and use the following comm
 
 `exit;`
 
+[[images/devenv_setup/0020_workbench1.png]]
+
 You can now click the workbench icon on the VM desktop.
 
-Click the Local Instance 3306 box on the left and enter 12345678 for the password. Click continue anyway and the app will open. expand the swgemu tab on the bottom left hand side.
+Click the Local Instance 3306 box on the left and enter 12345678 for the password.
+
+[[images/devenv_setup/0021_workbench2.png]]
+
+Click continue anyway and the app will open. Expand the swgemu tab on the bottom left hand side.
 
 Highlight the galaxy tab, hover the mouse over it and click the table icon. you will see the default settings for the server. You'll need to change this for your ip address and the server name if you wish to.
 
-Change the IP to the IP in the right hand concy window, mine was 192.168.1.226 yours may be different.
+[[images/devenv_setup/0022_workbench3.png]]
+
+Change the IP to the IP in the right hand conky window, mine was 192.168.1.226 yours may be different.
+
+[[images/devenv_setup/0023_workbench4.png]]
+
+[[images/devenv_setup/0024_workbench5.png]]
+
+[[images/devenv_setup/0025_conky.png]]
 
 Click apply, apply and close. Reboot VM.
 
