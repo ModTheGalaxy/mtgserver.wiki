@@ -45,6 +45,7 @@ This is the code for the first screen of the conversation.
 }
 tutorial_0001_han_solo_convo_template:addScreen(first_screen);```
 
+
 and this is what the player should see for the first screen.
 
 [[images/the_tutorial/0001_han_screen1.jpg]]
@@ -63,6 +64,7 @@ The responses have two entries, the first is the speech, the second is the ID of
 	}
 }
 tutorial_0001_han_solo_convo_template:addScreen(why);```
+
 
 And the player will see this.
 
