@@ -19,6 +19,7 @@ Thanks to m5215
 Or I just removed the restriction so you can do it anywhere.
 
 `if (zone != nullptr)`
+
 `session->migrateStats();`
 
 Commit:
