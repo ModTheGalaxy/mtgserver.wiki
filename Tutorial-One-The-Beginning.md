@@ -186,7 +186,7 @@ All conversation handlers are based on this and range from simple like this one 
 
 The screenplay spawns the NPC's needed and the Falcon behind the starport. It also spawns an active area. So whats an active area?
 
-Basically it's just a circular area you set the position and radius of, you set up an observer, in this case "ENTEREDAREA" which fires the notifyEnteredAreaOne function when anything enters it.
+Basically it's just a circular area you set the position and radius of, you set up an observer, in this case "ENTEREDAREA" which fires the notifyEnteredAreaOne function when anything enters it. The active area is used extensively in pre existing and now also, custom content so that's why it's being used here.
 
 The notifyEnteredAreaOne fuction then determines the appropriate course of action for the object entering the area.
 
