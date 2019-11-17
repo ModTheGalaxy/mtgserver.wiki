@@ -1,3 +1,5 @@
+This allows a player to migrate their own stats anywhere without the need to see an entertainer.
+
 The file to edit is:
 MMOCoreORB/src/server/zone/objects/creature/commands/RequestSetStatMigrationDataCommand.h Line 88:
 
