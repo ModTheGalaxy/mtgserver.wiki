@@ -1,7 +1,5 @@
-contents go here
+## MtG Server Wiki Content Index
 
-Server Mod Index
+[The Development Environment](https://github.com/ModTheGalaxy/mtgserver/wiki/Development-Environment)
 
-This is a brand new wiki.
-
-It will be updated asap. 27/10/2019
+[Server modifications Index](https://github.com/ModTheGalaxy/mtgserver/wiki/Server-Mod-Index)
