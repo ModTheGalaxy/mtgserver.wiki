@@ -23,10 +23,19 @@ To set up MySQL Workbench, open a new terminal window and use the following comm
 Once an account has been created you can set the admin level by issuing these commands.
 
 
+`sudo mysql -u root`
+
+`show databases;`
+
+`use swgemu;`
+
+`show tables;`
+
 `select * from accounts;`
 
 `update `accounts` set `admin_level` = '15' where `accounts`.`username` = 'yourAccountNameHere';`
 
+`exit;`
 
 
 
