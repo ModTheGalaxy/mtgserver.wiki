@@ -26,11 +26,11 @@ I copied an exising template file of Han Solo and renamed it tutorial_0001_han_s
 
 ## Screenplay file
 
-    This contains all the code functions for everything that happents during the quest. I copied the blank screenplay base file and edited with new name and saved the the custom screenplays folder /the_tutorial.
+This contains all the code functions for everything that happents during the quest. I copied the blank screenplay base file and edited with new name and saved the the custom screenplays folder /the_tutorial.
 
 ## The Conversation template.
 
-    This is the file that contains the actual speech and player options you see on screen when talking to an NPC. Each chunk of code in the template is called a screen and must have its own unique ID. It will show what the NPC is saying and any player responses. In this example The NPC dialogue is custom text, but it can use strings as well. 
+This is the file that contains the actual speech and player options you see on screen when talking to an NPC. Each chunk of code in the template is called a screen and must have its own unique ID. It will show what the NPC is saying and any player responses. In this example The NPC dialogue is custom text, but it can use strings as well. 
 
 This is the code for the first screen of the conversation.
 
