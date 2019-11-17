@@ -47,7 +47,7 @@ tutorial_0001_han_solo_convo_template:addScreen(first_screen);`
 
 and this is what the player should see for the first screen.
 
-[[images/devenv_setup/0001_han_screen1.jpg]]
+[[images/the_tutorial/0001_han_screen1.jpg]]
 
 You can see, the NPC text in the customDialogText line and the player responses in the options line.
 
@@ -67,7 +67,7 @@ tutorial_0001_han_solo_convo_template:addScreen(why);`
 And the player will see this.
 
 
-[[images/devenv_setup/0002_han_screen2.jpg]]
+[[images/the_tutorial/0002_han_screen2.jpg]]
 
 If the stopConversation line is false there must be options for the player to select. Correspondingly, if it's set to true, then there can be no player options and the convo will end.
 
@@ -81,7 +81,7 @@ Like this:
 }
 tutorial_0001_han_solo_convo_template:addScreen(exit_one);`
 
-[[images/devenv_setup/0003_han_screen3.jpg]]
+[[images/the_tutorial/0003_han_screen3.jpg]]
 
 This is the basic format for any conversation, which can have as many screens as you need for the quest etc.
 
