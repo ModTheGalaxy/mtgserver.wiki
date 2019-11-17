@@ -182,7 +182,7 @@ Follow it as you do the task and see how it works in practice.
 All conversation handlers are based on this and range from simple like this one to complex ones for some of the bigger quests.
 
 
-So the screenplay functions.
+## The Screenplay Functions.
 
 The screenplay spawns the NPC's needed and the Falcon behind the starport. It also spawns an active area. So whats an active area?
 
