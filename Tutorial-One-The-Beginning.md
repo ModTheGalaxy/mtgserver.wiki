@@ -175,7 +175,7 @@ So this is the actual screen handler chunk. In this short screenplay, the player
 
 So when that option is clicked, the function does this:
 
-    Sets the players screenplay state to accepted_task, plays a music message and sends the player an on screen message.
+Sets the players screenplay state to accepted_task, plays a music message and sends the player an on screen message.
 
 Follow it as you do the task and see how it works in practice.
 
