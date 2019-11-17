@@ -20,7 +20,5 @@ Or I just removed the restriction so you can do it anywhere.
 
 `if (zone != nullptr)`
 
-`session->migrateStats();`
-
 Commit:
 https://github.com/ModTheGalaxy/mtgserver/commit/9d4e79ee75e78b8c30b34a0b36c686758975ff24
