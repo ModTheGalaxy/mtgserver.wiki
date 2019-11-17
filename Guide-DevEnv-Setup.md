@@ -131,6 +131,14 @@ Change the IP to the IP in the right hand conky window, mine was 192.168.1.226 y
 
 [[images/devenv_setup/0025_conky.png]]
 
+To edit the admin level of an account, select the accout table icon in the schema window.
+
+[[images/devenv_setup/0026_sql_acc1.png]]
+
+Now in the row for your account, change the number in the admin_level column to 15.
+
+[[images/devenv_setup/0027_sql_acc2.png]]
+
 Click apply, apply and close. Reboot VM.
 
 In the terminal that opens, type ./core3 and enter.
