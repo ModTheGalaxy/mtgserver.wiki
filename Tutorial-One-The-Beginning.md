@@ -1,6 +1,6 @@
 ## Tutorial Screenplay One - The Beginning.
 
-Due to many requests for information regarding screenplays and quests, I've put together a small screelplay to show you how a simple screenplay is made and the files needed. The intention is to build on this to make a series of sample quests that can be used to preduce your own screenplays and content. More detailed information is commented in the actual screenplay file. I would suggest. If you decide to follow this guide, you do the quest and try to follow the code in each of the files.
+Due to many requests for information regarding screenplays and quests, I've put together a small screenplay to show you how a simple screenplay is made and the files needed. The intention is to build on this to make a series of sample quests that can be used to produce your own screenplays and content. More detailed information is commented in the actual screenplay file. I would suggest. If you decide to follow this guide, you do the quest and try to follow the code in each of the files.
 
 So, whats needed for this basic screenplay?
 
@@ -13,7 +13,7 @@ So, whats needed for this basic screenplay?
 
 Brief overview of the plot.
 
-Screenplay starts in the cantina in Mos Eisley, with Han and Chewie sitting in an alcove at the back of the cantina. It has the Millenium Falcon Parked behind Mos Eisley starport. Han just wants you to check up on the Falcon for him.
+Screenplay starts in the cantina in Mos Eisley, with Han and Chewie sitting in an alcove at the back of the cantina. It has the Millennium Falcon Parked behind Mos Eisley starport. Han just wants you to check up on the Falcon for him.
 
 Git commit for all the files needed.
 https://github.com/ModTheGalaxy/mtgserver/commit/4540aef1d577d130d4001078ec2409a179f123ef
@@ -22,11 +22,11 @@ So let's run through the files.
 
 ## The NPC files.
 
-I copied an exising template file of Han Solo and renamed it tutorial_0001_han_solo.lua. Opened it up and changed the template name to tutorial_0001_han_solo. There are three instances in the file. I also added it to the serverobjects file that calls all the template files.
+I copied an existing template file of Han Solo and renamed it tutorial_0001_han_solo.lua. Opened it up and changed the template name to tutorial_0001_han_solo. There are three instances in the file. I also added it to the serverobjects file that calls all the template files.
 
 ## Screenplay file
 
-This contains all the code functions for everything that happents during the quest. I copied the blank screenplay base file and edited with new name and saved the the custom screenplays folder /the_tutorial.
+This contains all the code functions for everything that happens during the quest. I copied the blank screenplay base file and edited with new name and saved the the custom screenplays folder /the_tutorial.
 
 ## The Conversation template.
 
@@ -121,7 +121,7 @@ This is the name of the new handler uses the convo handler code located elsewher
 
 	luaClassHandler = "tutorial_0001_han_solo_convo_handler",
 
-The first chunk of code deals with the inital screen the player sees, based on certain criteria set inside it. So Our sample is this:
+The first chunk of code deals with the initial screen the player sees, based on certain criteria set inside it. So Our sample is this:
 
 	function tutorial_0001_han_solo_convo_handler:getInitialScreen(pPlayer, pNpc, pConvTemplate)
 
@@ -148,7 +148,7 @@ The first chunk of code deals with the inital screen the player sees, based on c
 		end
 	end
 
-this contains three if statements that have the states the player may have in this screenplay. If the player has none of those, it returns the first screen og the conversation.
+this contains three if statements that have the states the player may have in this screenplay. If the player has none of those, it returns the first screen of the conversation.
 
 So in order.
     state 1 - task one active - Returns a task incomplete screen.
@@ -157,7 +157,7 @@ So in order.
 
     If none of the above then the first screen is returned to the player.
 
-The last part deals with what the player does, by using the screen name to start the relevant fuction in the screenplay.
+The last part deals with what the player does, by using the screen name to start the relevant function in the screenplay.
 
 	function tutorial_0001_han_solo_convo_handler:runScreenHandlers(pConvTemplate, pPlayer, pNpc, selectedOption, pConvScreen)
 		local screen = LuaConversationScreen(pConvScreen)
@@ -190,14 +190,14 @@ Basically it's just a circular area you set the position and radius of, you set 
 
 The notifyEnteredAreaOne fuction then determines the appropriate course of action for the object entering the area.
 
-In our case, if it's anything other than a player it ignores it, if the player does not have the screenplay state, it ignore them too. But, if the player has the correct state, it runs this piece of code:
+In our case, if it's anything other than a player it ignores it, if the player does not have the screenplay state, it ignores them too. But, if the player has the correct state, it runs this piece of code:
 
 		CreatureObject(pPlayer):sendSystemMessage(" \\#FFFF00\\<Communicator>  \\#FFFFFF\\Ok Kid, looks like she's all in one piece, come on back to the cantina.")
 		CreatureObject(pPlayer):playMusicMessage("sound/ui_quest_waypoint_patrol.snd")
 		CreatureObject(pPlayer):removeScreenPlayState(1, "tutorial_one")
 		CreatureObject(pPlayer):setScreenPlayState(2, "tutorial_one")
 
-This sends a message, plays some music and removes the original screenplay state. It does this as the active area would trigger everytime the player went in and out of the area, which we dont want, it then sets the state to the next so the quest can continue.
+This sends a message, plays some music and removes the original screenplay state. It does this as the active area would trigger every time the player went in and out of the area, which we don't want, it then sets the state to the next so the quest can continue.
 
 Once the player returns to Han in the cantina, that state is removed and the final quest_complete state is set.
 
