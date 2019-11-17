@@ -33,7 +33,7 @@ The NPC files.
 
 This is the code for the first screen of the conversation.
 
-`first_screen = ConvoScreen:new {
+```first_screen = ConvoScreen:new {
 	id = "first_screen",
 	-- leftDialog = "",
 	customDialogText = "Listen kid, if you wanna get on around here, you're gonna have to learn to code!",
@@ -43,7 +43,7 @@ This is the code for the first screen of the conversation.
 		{"What if I don't want to?", "exit_one"}
 	}
 }
-tutorial_0001_han_solo_convo_template:addScreen(first_screen);`
+tutorial_0001_han_solo_convo_template:addScreen(first_screen);```
 
 and this is what the player should see for the first screen.
 
