@@ -1,0 +1,25 @@
+The file to edit is:
+MMOCoreORB/src/server/zone/objects/creature/commands/RequestSetStatMigrationDataCommand.h Line 88:
+
+
+ORIGINAL CODE
+This just state if the zone is not null or is the named zone tutorial then you can migrate your own stats.
+
+`if (zone != NULL && zone->getZoneName() == "tutorial")`
+
+
+
+MODIFIED CODE
+This mod adds additional named planets to the list.
+
+`if (zone != NULL && (zone->getZoneName() == "tutorial" or "tatooine" or "corellia" or "dantooine" or "dathomir" or "endor" or "lok" or "naboo" or "rori" or "talus" or "yavin4"))`
+
+Thanks to m5215
+
+Or I just removed the restriction so you can do it anywhere.
+
+`		if (zone != nullptr)
+			session->migrateStats();`
+
+Commit:
+https://github.com/ModTheGalaxy/mtgserver/commit/9d4e79ee75e78b8c30b34a0b36c686758975ff24
