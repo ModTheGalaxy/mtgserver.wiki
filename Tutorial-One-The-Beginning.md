@@ -151,6 +151,7 @@ The first chunk of code deals with the initial screen the player sees, based on 
 this contains three if statements that have the states the player may have in this screenplay. If the player has none of those, it returns the first screen of the conversation.
 
 So in order.
+
     state 1 - task one active - Returns a task incomplete screen.
     state 2 - task one complete - Here a reward is issued. Returns the task complete screen.
     state 3 - quest has been completed - Returns the quest complete screen.
