@@ -1,6 +1,6 @@
 ## Tutorial Screenplay One - The Beginning.
 
-Due to many requests for information regarding screenplays and quests, I've put together a small screenplay to show you how a simple screenplay is made and the files needed. The intention is to build on this to make a series of sample quests that can be used to produce your own screenplays and content. More detailed information is commented in the actual screenplay file. I would suggest. If you decide to follow this guide, you do the quest and try to follow the code in each of the files.
+Due to many requests for information regarding screenplays and quests, I've put together a small screenplay to show you how a simple screenplay is made and the files needed. The intention is to build on this to make a series of sample quests that can be used to produce your own screenplays and content. More detailed information is commented in the actual screenplay file. I would suggest, if you decide to follow this guide, you do the quest and try to follow the code in each of the files.
 
 So, whats needed for this basic screenplay?
 
