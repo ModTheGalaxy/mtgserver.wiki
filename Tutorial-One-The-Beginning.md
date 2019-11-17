@@ -54,16 +54,16 @@ You can see, the NPC text in the customDialogText line and the player responses 
 
 The responses have two entries, the first is the speech, the second is the ID of the screen that selecting that options takes you to. So in this case if you click Why, the code for the next screen is:
 
-`why = ConvoScreen:new {
-	id = "why",
-	customDialogText = "Because it's where the excitement is kid. Your own custom adventures, your very own story to tell. Sound good to you?",
-	stopConversation = "false",
-	options = {
-		{"It's what i need to do, count me in!", "great_kid"},
-		{"Sounds like rubbish to me!", "exit_one"}
+	why = ConvoScreen:new {
+		id = "why",
+		customDialogText = "Because it's where the excitement is kid. Your own custom adventures, your very own story to tell. Sound good to you?",
+		stopConversation = "false",
+		options = {
+			{"It's what i need to do, count me in!", "great_kid"},
+			{"Sounds like rubbish to me!", "exit_one"}
+		}
 	}
-}
-tutorial_0001_han_solo_convo_template:addScreen(why);`
+	tutorial_0001_han_solo_convo_template:addScreen(why);
 
 
 And the player will see this.
@@ -75,13 +75,13 @@ If the stopConversation line is false there must be options for the player to se
 
 Like this:
 
-`exit_one = ConvoScreen:new {
-	id = "exit_one",
-	customDialogText = "Then it looks like you're set for a life cleaning up Ewok Poodoo! Get lost kid!",
-	stopConversation = "true",
-	options = {}
-}
-tutorial_0001_han_solo_convo_template:addScreen(exit_one);`
+	exit_one = ConvoScreen:new {
+		id = "exit_one",
+		customDialogText = "Then it looks like you're set for a life cleaning up Ewok Poodoo! Get lost kid!",
+		stopConversation = "true",
+		options = {}
+	}
+	tutorial_0001_han_solo_convo_template:addScreen(exit_one);
 
 [[images/the_tutorial/0003_han_screen3.jpg]]
 
@@ -95,57 +95,57 @@ It can be quite a daunting set of code to follow, but just remember it does only
 
 In its simplest form it actually is very basic as uses code elsewhere, that at the moment, you wont need to worry about. This is the basic screen handler code.
 
-`tutorial_0001_han_solo_convo_handler = conv_handler:new {}
+	tutorial_0001_han_solo_convo_handler = conv_handler:new {}
 
-function tutorial_0001_han_solo_convo_handler:getInitialScreen(pPlayer, pNpc, pConvTemplate)
+	function tutorial_0001_han_solo_convo_handler:getInitialScreen(pPlayer, pNpc, pConvTemplate)
 
-	local convoTemplate = LuaConversationTemplate(pConvTemplate)
+		local convoTemplate = LuaConversationTemplate(pConvTemplate)
 
-		return convoTemplate:getScreen("first_screen")
+			return convoTemplate:getScreen("first_screen")
+		end
 	end
-end
 
-function tutorial_0001_han_solo_convo_handler:runScreenHandlers(pConvTemplate, pPlayer, pNpc, selectedOption, pConvScreen)
-	local screen = LuaConversationScreen(pConvScreen)
-	local screenID = screen:getScreenID()
+	function tutorial_0001_han_solo_convo_handler:runScreenHandlers(pConvTemplate, pPlayer, pNpc, selectedOption, pConvScreen)
+		local screen = LuaConversationScreen(pConvScreen)
+		local screenID = screen:getScreenID()
 
-    return pConvScreen
-end```
+		return pConvScreen
+	end
 
 So let's start to break it down.
 
-```tutorial_0001_han_solo_convo_handler = conv_handler:new {}`
+	tutorial_0001_han_solo_convo_handler = conv_handler:new {}
 
 This is the name of the new handler uses the convo handler code located elsewhere. It is also in the used in the template file header. Look for:
 
-`luaClassHandler = "tutorial_0001_han_solo_convo_handler",`
+	luaClassHandler = "tutorial_0001_han_solo_convo_handler",
 
 The first chunk of code deals with the inital screen the player sees, based on certain criteria set inside it. So Our sample is this:
 
-`function tutorial_0001_han_solo_convo_handler:getInitialScreen(pPlayer, pNpc, pConvTemplate)
+	function tutorial_0001_han_solo_convo_handler:getInitialScreen(pPlayer, pNpc, pConvTemplate)
 
-	local convoTemplate = LuaConversationTemplate(pConvTemplate)
+		local convoTemplate = LuaConversationTemplate(pConvTemplate)
 
-	if (CreatureObject(pPlayer):hasScreenPlayState(1, "tutorial_one")) then
+		if (CreatureObject(pPlayer):hasScreenPlayState(1, "tutorial_one")) then
+			
+			return convoTemplate:getScreen("task_one_active")
+		
+		elseif (CreatureObject(pPlayer):hasScreenPlayState(2, "tutorial_one")) then
 
-        return convoTemplate:getScreen("task_one_active")
+			CreatureObject(pPlayer):addCashCredits(10000, true)
+			CreatureObject(pPlayer):playMusicMessage("sound/ui_npe2_quest_credits.snd")
+			CreatureObject(pPlayer):sendSystemMessage(" \\#FFFF00\\Quest completed:  \\#FFFFFF\\Checking the Falcon.")
+			CreatureObject(pPlayer):removeScreenPlayState(2, "tutorial_one")
+			CreatureObject(pPlayer):setScreenPlayState(4, "tutorial_one")
+			return convoTemplate:getScreen("task_one_complete")
 
-	elseif (CreatureObject(pPlayer):hasScreenPlayState(2, "tutorial_one")) then
+		elseif (CreatureObject(pPlayer):hasScreenPlayState(4, "tutorial_one")) then
+			return convoTemplate:getScreen("quest_complete")
 
-		CreatureObject(pPlayer):addCashCredits(10000, true)
-		CreatureObject(pPlayer):playMusicMessage("sound/ui_npe2_quest_credits.snd")
-		CreatureObject(pPlayer):sendSystemMessage(" \\#FFFF00\\Quest completed:  \\#FFFFFF\\Checking the Falcon.")
-		CreatureObject(pPlayer):removeScreenPlayState(2, "tutorial_one")
-		CreatureObject(pPlayer):setScreenPlayState(4, "tutorial_one")
-		return convoTemplate:getScreen("task_one_complete")
-
-	elseif (CreatureObject(pPlayer):hasScreenPlayState(4, "tutorial_one")) then
-		return convoTemplate:getScreen("quest_complete")
-
-	else	
-		return convoTemplate:getScreen("first_screen")
+		else	
+			return convoTemplate:getScreen("first_screen")
+		end
 	end
-end`
 
 this contains three if statements that have the states the player may have in this screenplay. If the player has none of those, it returns the first screen og the conversation.
 
@@ -158,17 +158,17 @@ So in order.
 
 The last part deals with what the player does, by using the screen name to start the relevant fuction in the screenplay.
 
-`function tutorial_0001_han_solo_convo_handler:runScreenHandlers(pConvTemplate, pPlayer, pNpc, selectedOption, pConvScreen)
-	local screen = LuaConversationScreen(pConvScreen)
-	local screenID = screen:getScreenID()
+	function tutorial_0001_han_solo_convo_handler:runScreenHandlers(pConvTemplate, pPlayer, pNpc, selectedOption, pConvScreen)
+		local screen = LuaConversationScreen(pConvScreen)
+		local screenID = screen:getScreenID()
 
-    if (screenID == "accept_task_one") then
-		CreatureObject(pPlayer):setScreenPlayState(1, "tutorial_one")
-		CreatureObject(pPlayer):playMusicMessage("sound/ui_npe2_quest_received.snd")
-		CreatureObject(pPlayer):sendSystemMessage(" \\#FFFF00\\Quest received:  \\#FFFFFF\\Checking the Falcon.")
-    end
-    return pConvScreen
-end`
+		if (screenID == "accept_task_one") then
+			CreatureObject(pPlayer):setScreenPlayState(1, "tutorial_one")
+			CreatureObject(pPlayer):playMusicMessage("sound/ui_npe2_quest_received.snd")
+			CreatureObject(pPlayer):sendSystemMessage(" \\#FFFF00\\Quest received:  \\#FFFFFF\\Checking the Falcon.")
+		end
+		return pConvScreen
+	end
 
 So this is the actual screen handler chunk. In this short screenplay, the player has only one choice to make, to do the task or not. If you accept, the screen name is "accept_task_one", find it in the template file.
 
@@ -191,10 +191,10 @@ The notifyEnteredAreaOne fuction then determines the appropriate course of actio
 
 In our case, if it's anything other than a player it ignores it, if the player does not have the screenplay state, it ignore them too. But, if the player has the correct state, it runs this piece of code:
 
-`		CreatureObject(pPlayer):sendSystemMessage(" \\#FFFF00\\<Communicator>  \\#FFFFFF\\Ok Kid, looks like she's all in one piece, come on back to the cantina.")
+		CreatureObject(pPlayer):sendSystemMessage(" \\#FFFF00\\<Communicator>  \\#FFFFFF\\Ok Kid, looks like she's all in one piece, come on back to the cantina.")
 		CreatureObject(pPlayer):playMusicMessage("sound/ui_quest_waypoint_patrol.snd")
 		CreatureObject(pPlayer):removeScreenPlayState(1, "tutorial_one")
-		CreatureObject(pPlayer):setScreenPlayState(2, "tutorial_one")`
+		CreatureObject(pPlayer):setScreenPlayState(2, "tutorial_one")
 
 This sends a message, plays some music and removes the original screenplay state. It does this as the active area would trigger everytime the player went in and out of the area, which we dont want, it then sets the state to the next so the quest can continue.
 
