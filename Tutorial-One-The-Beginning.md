@@ -20,14 +20,15 @@ https://github.com/ModTheGalaxy/mtgserver/commit/4540aef1d577d130d4001078ec2409a
 
 So let's run through the files.
 
-The NPC files.
-    I copied an exising template file of Han Solo and renamed it tutorial_0001_han_solo.lua. Opened it up and changed the template name to tutorial_0001_han_solo. There are three instances in the file. I also added it to the serverobjects file that calls all the template files.
+## The NPC files.
 
-# Screenplay file
+I copied an exising template file of Han Solo and renamed it tutorial_0001_han_solo.lua. Opened it up and changed the template name to tutorial_0001_han_solo. There are three instances in the file. I also added it to the serverobjects file that calls all the template files.
+
+## Screenplay file
 
     This contains all the code functions for everything that happents during the quest. I copied the blank screenplay base file and edited with new name and saved the the custom screenplays folder /the_tutorial.
 
-# The conversation template.
+## The Conversation template.
 
     This is the file that contains the actual speech and player options you see on screen when talking to an NPC. Each chunk of code in the template is called a screen and must have its own unique ID. It will show what the NPC is saying and any player responses. In this example The NPC dialogue is custom text, but it can use strings as well. 
 
