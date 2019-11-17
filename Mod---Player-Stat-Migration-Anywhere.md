@@ -5,14 +5,14 @@ MMOCoreORB/src/server/zone/objects/creature/commands/RequestSetStatMigrationData
 ### Original Code:
 This just state if the zone is not null or is the named zone tutorial then you can migrate your own stats.
 
-`if (zone != NULL && zone->getZoneName() == "tutorial")`
+`if (zone != nullptr && zone->getZoneName() == "tutorial")`
 
 
 
 ### Modified Code:
 This mod adds additional named planets to the list.
 
-`if (zone != NULL && (zone->getZoneName() == "tutorial" or "tatooine" or "corellia" or "dantooine" or "dathomir" or "endor" or "lok" or "naboo" or "rori" or "talus" or "yavin4"))`
+`if (zone != nullptr && (zone->getZoneName() == "tutorial" or "tatooine" or "corellia" or "dantooine" or "dathomir" or "endor" or "lok" or "naboo" or "rori" or "talus" or "yavin4"))`
 
 Thanks to m5215
 
