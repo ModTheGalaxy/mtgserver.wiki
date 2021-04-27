@@ -15,11 +15,11 @@ Navigate to where you save the MtGServer download and select the file. Click nex
 
 When the import has finished, the VM will be shown in the left hand pane. Right click on the Vm and select settings. Adjust the settings for your computer. Memory allocation, cores etc. Just make sure the invalid settings icon is not displayed at the bottom of the box, if it is fix any problems and continue. When finished, click OK. You can double click the VM to start it.
 
-[[images/devenv_setup/0005_settings.png]]
+[[images/devenv_setup/mtg_002.png]]
 
 You should then see the VM desktop.
 
-[[images/devenv_setup/0006_vm_desktop.png]]
+[[images/devenv_setup/mtg_004.png]]
 
 We just need to do a couple of things before we can load the server code.
 
