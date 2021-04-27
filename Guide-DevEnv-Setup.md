@@ -20,6 +20,28 @@ You should then see the VM desktop.
 
 [[images/devenv_setup/mtg_004.PNG]]
 
+With this VM, the MtGServer code is already downloaded and the MySQL database is already set up for access on your local network.
+
+All you need to do now is update the code, copy the tre files to the VM and build the server.
+
+Sounds a lot, but, most of the hard work has been done already.
+
+Let's deal with the update and build process first.
+
+Open the file explorer and navigate to ~/swgemu/workspace/mtgserver
+
+[[images/devenv_setup/mtg_004.png]]
+
+
+
+ but the server has not been built.
+
+Also the 
+
+
+
+
+
 We just need to do a couple of things before we can load the server code.
 
 First in the terminal window that opened, type:
