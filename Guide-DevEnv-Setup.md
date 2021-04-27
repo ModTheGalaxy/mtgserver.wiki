@@ -30,7 +30,7 @@ Let's deal with the update and build process first.
 
 Open the file explorer and navigate to ~/swgemu/workspace/mtgserver
 
-[[images/devenv_setup/mtg_004.png]]
+[[images/devenv_setup/mtg_005.png]]
 
 
 
