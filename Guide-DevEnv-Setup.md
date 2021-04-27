@@ -57,6 +57,12 @@ You will need to make a folder on the C drive of your host called c:\vmshare
 
 [[images/devenv_setup/mtg_003.png]]
 
+If you copy your tre files to this folder, it's easy just to select them and copy them across.
+
+Of course if you know other methods, your free to do it however you want. The tre files just need to be in..
+
+/home/swgemu/workspace/tre
+
 
 
 
