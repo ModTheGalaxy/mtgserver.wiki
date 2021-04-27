@@ -9,7 +9,10 @@ Open virtualBox and select "import appliance" from the file menu.
 
 [[images/devenv_setup/0001_import.png]]
 
-Navigate to where you save the MtGServer download and select the file. Click next and select "Include all network adapter MAC addresses". It's good to get into the habit of selecting this as it save having to keep changing the IP address in your client if you add a new VM. For this VM you must do it as the ip address is set for bot IP and the MySQL database. Click Import.
+Navigate to where you saved the MtGServer download and select the file. Click next and select "Include all network adapter MAC addresses". It's good to get into the habit of selecting this as it save having to keep changing the IP address in your client if you add a new VM. For this VM you must do it as the IP address is set for bot IP and the MySQL database. Click Import.
+
+[[images/devenv_setup/0001_import.png]]
+
 
 When the import has finished, the VM will be shown in the left hand pane. Right click on the Vm and select settings. Adjust the settings for your computer. Memory allocation, cores etc. Just make sure the invalid settings icon is not displayed at the bottom of the box, if it is fix any problems and continue. When finished, click OK. You can double click the VM to start it.
 
