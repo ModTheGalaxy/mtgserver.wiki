@@ -14,7 +14,7 @@ Navigate to where you saved the MtGServer download and select the file. Click ne
 [[images/devenv_setup/mtg_002.PNG]]
 
 
-When the import has finished, the VM will be shown in the left hand pane. Right click on the Vm and select settings. Adjust the settings for your computer. Memory allocation, cores etc. Just make sure the invalid settings icon is not displayed at the bottom of the box, if it is fix any problems and continue. When finished, click OK. You can double click the VM to start it.
+When the import has finished, the VM will be shown in the left hand pane. Right click on the Vm and select settings. Adjust the settings for your computer. Memory allocation, cores etc. Just make sure the invalid settings icon is not displayed at the bottom of the box, if it is, fix any problems and continue. When finished, click OK. You can double click the VM to start it.
 
 You should then see the VM desktop.
 
