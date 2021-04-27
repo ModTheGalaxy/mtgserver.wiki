@@ -32,7 +32,13 @@ Open the file explorer and navigate to ~/swgemu/workspace/mtgserver
 
 [[images/devenv_setup/mtg_005.png]]
 
+Right click in the right hand pane, somewhere under the files. Select open in terminal from the drop down.
 
+A terminal will open in that folder.
+
+type ./update.sh and press enter.
+
+[[images/devenv_setup/mtg_006.png]]
 
  but the server has not been built.
 
