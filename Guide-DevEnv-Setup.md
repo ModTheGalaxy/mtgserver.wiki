@@ -11,7 +11,7 @@ Open virtualBox and select "import appliance" from the file menu.
 
 Navigate to where you save the MtGServer download and select the file. Click next and select "Include all network adapter MAC addresses". It's good to get into the habit of selecting this as it save having to keep changing the IP address in your client if you add a new VM. Click Import.
 
-[[images/devenv_setup/mtg_002.png]]
+[[images/devenv_setup/mtg_002.PNG]]
 
 When the import has finished, the VM will be shown in the left hand pane. Right click on the Vm and select settings. Adjust the settings for your computer. Memory allocation, cores etc. Just make sure the invalid settings icon is not displayed at the bottom of the box, if it is fix any problems and continue. When finished, click OK. You can double click the VM to start it.
 
