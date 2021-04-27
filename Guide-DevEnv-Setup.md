@@ -4,6 +4,11 @@ Requirements.
 
     VirtualBox
     MtGServer VM download
+    Folder on C drive called /vmshare
+
+Before you start anything, create a folder on your host machine, /vmshare
+
+copy the tre files to this folder, we can copy them to the VM soon.
 
 Open virtualBox and select "import appliance" from the file menu.
 
@@ -39,6 +44,22 @@ A terminal will open in that folder.
 type ./update.sh and press enter.
 
 [[images/devenv_setup/mtg_006.png]]
+
+The server will pull the latest code from the repository, then build the changes.
+
+That's it, job done.... Almost.
+
+We now just have to copy the tre files to the server.
+
+There is a shared folder set up between the VM and the host system.
+
+You will need to make a folder on the C drive of your host called c:\vmshare
+
+[[images/devenv_setup/mtg_003.png]]
+
+
+
+
 
  but the server has not been built.
 
