@@ -90,4 +90,6 @@ You should now be able to connect from your local network.
 
 Connecting from an external IP address is possible, but beyond the scope of this guide.
 
+## [Guide to edit SQL DB.](https://github.com/ModTheGalaxy/mtgserver/wiki/Guide-MySQL-Setup---Command-Line)
+
 Enjoy :)
