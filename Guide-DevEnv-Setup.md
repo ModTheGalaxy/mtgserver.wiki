@@ -6,9 +6,9 @@ All that needs to be done is install the virtualBox and the VM and copy over the
 
 There is one script to run that will pull the latest code from the MtGServer repo, build and then run the server in one go.
 
-There is also a bash script located on the desktop called update.sh. This will update the latest operating system and software updates. It's advisable to run this every so often by opening a terminal at the desktop and running:
+There is also a bash script located on the desktop called update-vm.sh. This will update the latest operating system and software updates. It's advisable to run this every so often by opening a terminal at the desktop and running:
 
-`./update.sh`
+`./update-vm.sh`
 
 You will be asked for the sudo password - 123456, then it will fetch and install the updates and reboot.
 
