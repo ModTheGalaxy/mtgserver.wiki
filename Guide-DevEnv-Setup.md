@@ -29,6 +29,9 @@ Open virtualBox and select "import appliance" from the file menu.
 
 Navigate to where you saved the MtGServer download and select the file. Click next and select "Include all network adapter MAC addresses". It's good to get into the habit of selecting this as it save having to keep changing the IP address in your client if you add a new VM. For this VM you must do it as the IP address is set for both IP and the MySQL database. Click Import.
 
+### If you forget to include MAC addresses or have an IP conflict:
+### Guide for changing IP address in DB [here.](https://github.com/ModTheGalaxy/mtgserver/wiki/Guide-MySQL-Setup---Command-Line)
+
 [[images/devenv_setup/mtg_002.PNG]]
 
 
