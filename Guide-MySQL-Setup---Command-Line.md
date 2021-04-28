@@ -28,6 +28,8 @@ Then simply exit with:
 
 `exit;`
 
+[[images/devenv_setup/mtg_008.png]]
+
 Once an account has been created you can set the admin level by issuing these commands.
 
 
