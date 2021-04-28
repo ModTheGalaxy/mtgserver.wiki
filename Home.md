@@ -6,6 +6,8 @@ This server is specifically for new post 14.1 content and server modifications c
 
 If you wish to submit work for inclusion in this repo, please do so via the MTG Server Content page [**here**](http://www.modthegalaxy.com/forums/forum-server-content). Full credit will be given for all work submitted.
 
+There is a VM for the repo [here.](https://drive.google.com/file/d/1Nk3_RwS31HgJoCeF0N4ZjLa_iVu7YKez/view?usp=sharing)
+
 The complete set of consolidated tre files are [**here.**](https://mega.nz/#F!fw0EzZ4I!RfRwyqE859Ad3kGlQv7T4Q) These contain all the usual Pre-CU assets plus everything that has been added so far.
 
 * All standard Pre-CU assets
