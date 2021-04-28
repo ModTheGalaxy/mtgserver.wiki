@@ -12,7 +12,7 @@ The complete set of consolidated tre files are [**here.**](https://mega.nz/#F!fw
 
 * All standard Pre-CU assets
 * All post 14.1 Weapons
-* All NGE assets - Houses, Armour, vehicles, NPC's etc.
+* All NGE assets - Houses, Armour, vehicles, NPC's & Mobs etc.
 
 It's ultimate purpose is to bring together information and guides for creating new content for use on SWGEmu's Core3 server.
 
