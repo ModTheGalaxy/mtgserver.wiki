@@ -1,6 +1,6 @@
 **MySQL Setup - Command line**
 
-To set up MySQL Workbench, open a new terminal window and use the following commands.
+To access the SQL database, open a new terminal window and use the following commands.
 
 `sudo mysql -u root`
 
