@@ -1,5 +1,11 @@
 **Development Environment Setup**
 
+This VM is now based on Linux Mint 20.1 and replaced the old Debian 8 VM. All repo code is included (but not built to save download space), and the IP and SQL database are set up and ready to go.
+
+All that needs to be done is install the virtualBox and the VM and copy over the tre files.
+
+There is one script to run that will pull the latest code from the MtGServer repo, build and then run the server in one go.
+
 Requirements.
 
     VirtualBox
