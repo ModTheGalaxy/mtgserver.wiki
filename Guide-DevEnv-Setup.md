@@ -5,21 +5,26 @@ Requirements.
     VirtualBox
     MtGServer VM download
     Folder on C drive called /vmshare
+    MtG Tre files.
 
-Before you start anything, create a folder on your host machine, /vmshare
+The VM download is [here.](https://drive.google.com/file/d/1Nk3_RwS31HgJoCeF0N4ZjLa_iVu7YKez/view?usp=sharing)
 
-copy the tre files to this folder, we can copy them to the VM soon.
+The tre files are located [here.](https://mega.nz/folder/fw0EzZ4I#RfRwyqE859Ad3kGlQv7T4Q)
+
+Before you start anything, create a folder on your host machine, C:\vmshare
+
+Copy the tre files to this folder, we can copy them to the VM soon.
 
 Open virtualBox and select "import appliance" from the file menu.
 
 [[images/devenv_setup/0001_import.png]]
 
-Navigate to where you saved the MtGServer download and select the file. Click next and select "Include all network adapter MAC addresses". It's good to get into the habit of selecting this as it save having to keep changing the IP address in your client if you add a new VM. For this VM you must do it as the IP address is set for bot IP and the MySQL database. Click Import.
+Navigate to where you saved the MtGServer download and select the file. Click next and select "Include all network adapter MAC addresses". It's good to get into the habit of selecting this as it save having to keep changing the IP address in your client if you add a new VM. For this VM you must do it as the IP address is set for both IP and the MySQL database. Click Import.
 
 [[images/devenv_setup/mtg_002.PNG]]
 
 
-When the import has finished, the VM will be shown in the left hand pane. Right click on the Vm and select settings. Adjust the settings for your computer. Memory allocation, cores etc. Just make sure the invalid settings icon is not displayed at the bottom of the box, if it is, fix any problems and continue. When finished, click OK. You can double click the VM to start it.
+When the import has finished, the VM will be shown in the left hand pane. Right click on the VM and select settings. Adjust the settings for your computer. Memory allocation, cores etc. Just make sure the invalid settings icon is not displayed at the bottom of the box, if it is, fix any problems and continue. When finished, click OK. You can double click the VM to start it.
 
 You should then see the VM desktop.
 
@@ -45,15 +50,15 @@ type ./update.sh and press enter.
 
 [[images/devenv_setup/mtg_006.png]]
 
-The server will pull the latest code from the repository, then build the changes.
+The server will pull the latest code from the repository, then build the changes. Once it finishes building, it will start the server for you.
 
 That's it, job done.... Almost.
 
-We now just have to copy the tre files to the server.
+We now just have to copy the tre files to the server. Now would be a good time while the server is building so the server will start correctly after the build.
 
 There is a shared folder set up between the VM and the host system.
 
-You will need to make a folder on the C drive of your host called c:\vmshare
+You will need to make a folder on the C drive of your host called C:\vmshare
 
 [[images/devenv_setup/mtg_003.png]]
 
@@ -63,13 +68,13 @@ Of course if you know other methods, your free to do it however you want. The tr
 
 /home/swgemu/workspace/tre
 
-Once the tre files are copied across, if you did this in the order of the guide. Once the server has built, it will then just run from the build script.
+Once the tre files are copied across, you can just wait for the build script to finish.
 
 The SQL database, is already setup and there is a config-local.lua in /MMOCoreORB/bin/conf
 
 This should mean, you really haven't anything else to do.
 
-Wait for the build to finish, then run. Afterthat, you should be able to connect from your network to the server.
+Wait for the build to finish and the server to start. You should be able to connect from your network to the server.
 
 IP address is 192.168.1.233 if nothing has been changed. 
 
