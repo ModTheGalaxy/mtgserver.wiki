@@ -17,6 +17,8 @@ The VM download is [here.](https://drive.google.com/file/d/1Nk3_RwS31HgJoCeF0N4Z
 
 The tre files are located [here.](https://mega.nz/folder/fw0EzZ4I#RfRwyqE859Ad3kGlQv7T4Q)
 
+### Sudo password: 123456
+
 Before you start anything, create a folder on your host machine, C:\vmshare
 
 Copy the tre files to this folder, we can copy them to the VM soon.
