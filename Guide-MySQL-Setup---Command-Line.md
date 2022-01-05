@@ -43,7 +43,7 @@ Once an account has been created you can set the admin level by issuing these co
 
 `select * from accounts;`
 
-`update `accounts` set `admin_level` = '15' where `accounts`.`username` = 'yourAccountNameHere';`
+`update `accounts` set `admin_level` = '15' where `accounts\`.`username` = 'yourAccountNameHere';`
 
 `exit;`
 
