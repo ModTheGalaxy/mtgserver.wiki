@@ -14,7 +14,7 @@ You will be asked for the password: 123456
 
 To change the name of the server:
 
-`update `galaxy` set `name` = 'Mod the Galaxy Testcenter' where `galaxy`.`galaxy_id` = '2';`
+\`update \`galaxy\` set \`name\` = \'Mod the Galaxy Testcenter\' where \`galaxy\`.\`galaxy_id\` = \'2\';\`
 
 To change the IP address:
 
