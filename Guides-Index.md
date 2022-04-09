@@ -1,3 +1,0 @@
-
-Guides Index goes here
-
